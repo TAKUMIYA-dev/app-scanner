@@ -1,0 +1,10 @@
+# Pythonキャッシュファイル
+__pycache__/
+*.py[cod]
+*$py.class
+
+# 環境変数ファイル
+.env
+*.db
+*.bak
+*.xlsx
